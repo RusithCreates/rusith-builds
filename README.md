@@ -98,14 +98,14 @@ Along the way, I explore AI and emerging technology, test ideas fast, and learn 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <a href="#"><img src="https://placehold.co/600x320/0B0F2A/22D3EE/png?text=SI+-+GO&font=montserrat" width="100%" alt="SI - GO" /></a>
+      <a href="#"><img src="si-go-logo.png" width="160" alt="SI - GO" /></a>
       <h4>SI - GO</h4>
       <img src="https://img.shields.io/badge/Status-In_Progress-22D3EE?style=flat-square&labelColor=0B0F2A" alt="In Progress" />
       <p><sub>Short description coming soon — one line on what it is and who it's for.</sub></p>
       <a href="#"><b>View project →</b></a>
     </td>
     <td width="50%" valign="top" align="center">
-      <a href="#"><img src="https://placehold.co/600x320/0B0F2A/8B5CF6/png?text=Siente+Sri+Lanka&font=montserrat" width="100%" alt="Siente Sri Lanka" /></a>
+    <a href="#"><img src="siente-logo.png" width="160" alt="Siente Sri Lanka" /></a>
       <h4>Siente Sri Lanka</h4>
       <img src="https://img.shields.io/badge/Status-In_Progress-22D3EE?style=flat-square&labelColor=0B0F2A" alt="In Progress" />
       <p><sub>Short description coming soon — one line on what it is and who it's for.</sub></p>
